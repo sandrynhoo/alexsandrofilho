@@ -34,9 +34,8 @@
   const nome = S.nome || '';
   const partes = nome.trim().split(/\s+/);
   const iniciais = partes.filter(Boolean).map((p) => p[0]).slice(0, 2).join('').toUpperCase() || 'AF';
-  document.title = nome || document.title;
   $('nome').innerHTML = partes.length > 1
-    ? `<span>${esc(partes.slice(0, -1).join(' '))}</span><span class="nome-contorno">${esc(partes.at(-1))}</span>`
+    ? `<span>${esc(partes.slice(0, -1).join(' '))}</span> <span class="nome-contorno">${esc(partes.at(-1))}</span>`
     : `<span>${esc(nome)}</span>`;
   $('titulo').textContent = S.titulo || '';
   $('marca').textContent = iniciais;

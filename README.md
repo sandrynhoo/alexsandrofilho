@@ -17,3 +17,8 @@ Tudo o que aparece no site fica em **`js/config.js`**:
 ## Publicação
 
 O site é publicado pelo GitHub Pages a partir da branch `main`. Toda mudança enviada para `main` vai para o ar em poucos minutos.
+
+## Google
+
+- `robots.txt` e `sitemap.xml` avisam o Google sobre o site.
+- No `index.html`, o bloco `application/ld+json` descreve quem você é e lista os seus perfis (`sameAs`). Ao criar um perfil novo, acrescente o link lá também.
