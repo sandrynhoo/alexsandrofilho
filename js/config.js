@@ -54,7 +54,7 @@ window.SITE = {
     bandeira: true,   // bandeira do Brasil ao lado do nome
     itens: [
       { rotulo: 'Formação', valor: 'TI e Jornalismo' },
-      { rotulo: 'Ensino', valor: 'IFAM e Fametro' },
+      { rotulo: 'Ensino', valor: 'IFAM | Fametro' },
       { rotulo: 'Nascimento', valor: '16/03/2003' },
       { rotulo: 'Local', valor: 'Manaus' },
     ],
