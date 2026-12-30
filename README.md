@@ -2,23 +2,39 @@
 
 Site pessoal de Alexsandro Filho.
 
-Página com o seu nome e as suas mídias sociais: **Esportes**, **IRL** e **Tech**, cada um com Instagram, TikTok e YouTube. É feito só em HTML, CSS e JavaScript: não precisa de banco de dados.
+Página com o seu nome e as suas mídias sociais: **Esportes**, **IRL** e **Tech**, cada um com Instagram, TikTok e YouTube. É feito só em HTML, CSS e JavaScript, sem banco de dados e sem dependências.
 
 ## Como editar
 
 Tudo o que aparece no site fica em **`js/config.js`**:
 
 - **Nome e título** (o título aparece em minúsculas embaixo do nome)
-- **Foto:** coloque o arquivo na pasta `img/` (por exemplo `img/foto.jpg`) e escreva `foto: 'img/foto.jpg'`. Sem foto, aparecem as iniciais.
+- **Foto de perfil** (`foto`): o círculo do topo. Usa `img/alexsandro-filho-perfil-*.webp` em 3 tamanhos. Sem foto, aparecem as iniciais.
 - **Perfis:** em cada canal, preencha `instagram`, `tiktok` e `youtube`. Pode ser só o `@perfil` ou o link completo. O que ficar vazio aparece como "em breve".
 - **Canais:** a ordem da lista é a ordem do site. Dá para trocar o nome e a cor de cada um.
 - **Sobre:** em `sobre`, cada item da lista é um parágrafo. Em `destaques` ficam os quadradinhos ao lado do texto.
+- **Google e redes sociais** (`seo`): título, descrição, dados da pessoa e a **imagem destacada** 16:9 (1200 × 675), que aparece no Sobre e quando o link é compartilhado.
+
+Depois de editar, rode:
+
+```bash
+node scripts/build.mjs
+```
+
+O script (Node.js 18+, sem instalar nada) escreve o conteúdo direto no `index.html`: título e metadados, dados estruturados, canais e Sobre. Ele também atualiza o `sitemap.xml` e avisa se alguma imagem não existir. Para só conferir se está tudo em dia, rode `node scripts/build.mjs --check`.
+
+Se esquecer de rodar, o site continua mostrando a mudança, porque o navegador monta o conteúdo a partir do `config.js`. Mas o Google e o compartilhamento no WhatsApp leem o `index.html`, então rode o script antes de publicar.
+
+## Arquivos
+
+- `index.html`: a página. As partes entre `<!--gerar:...-->` são escritas pelo build: não edite à mão.
+- `js/config.js`: o conteúdo. `js/render.js`: monta o HTML (usado pelo build e pelo navegador). `js/site.js`: menu, animações e efeitos.
+- `css/style.css`: o visual. `fonts/`: Sora e Inter, hospedadas no próprio site (licença SIL Open Font License 1.1).
+- `img/`: fotos em WebP (e a destacada também em JPG, para WhatsApp e Facebook) e ícones.
+- `favicon.ico`, `apple-touch-icon.png`, `site.webmanifest`: ícones do navegador e do celular.
+- `robots.txt` e `sitemap.xml`: orientam o Google.
+- `CNAME`: o domínio alexsandrofilho.com, usado pelo GitHub Pages. Não apague.
 
 ## Publicação
 
 O site é publicado pelo GitHub Pages a partir da branch `main`. Toda mudança enviada para `main` vai para o ar em poucos minutos.
-
-## Google
-
-- `robots.txt` e `sitemap.xml` avisam o Google sobre o site.
-- No `index.html`, o bloco `application/ld+json` descreve quem você é e lista os seus perfis (`sameAs`). Ao criar um perfil novo, acrescente o link lá também.
