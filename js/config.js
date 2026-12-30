@@ -15,8 +15,8 @@ window.SITE = {
   rodape: 'ASTROTURFING',   // texto depois do nome no rodapé (vazio = não aparece)
   // Foto de perfil (círculo do topo), em WebP com 3 tamanhos
   foto: {
-    src: 'img/alexsandro-filho-perfil-480.webp',
-    srcset: 'img/alexsandro-filho-perfil-160.webp 160w, img/alexsandro-filho-perfil-320.webp 320w, img/alexsandro-filho-perfil-480.webp 480w',
+    src: 'img/alexsandro-filho-perfil-2026-480.webp',
+    srcset: 'img/alexsandro-filho-perfil-2026-160.webp 160w, img/alexsandro-filho-perfil-2026-320.webp 320w, img/alexsandro-filho-perfil-2026-480.webp 480w',
     largura: 480, altura: 480,
     alt: 'Foto de perfil de Alexsandro Filho',
   },
@@ -71,9 +71,9 @@ window.SITE = {
     assuntos: ['Esportes', 'Futebol', 'Jornalismo', 'Tecnologia', 'Inteligência artificial', 'Lifestyle'],
     // Imagem destacada 16:9 (Google, Discover, WhatsApp, Instagram...)
     imagem: {
-      jpg: 'img/alexsandro-filho-digital-creator.jpg',
-      webp: 'img/alexsandro-filho-digital-creator.webp',
-      webpSrcset: 'img/alexsandro-filho-digital-creator-800.webp 800w, img/alexsandro-filho-digital-creator.webp 1200w',
+      jpg: 'img/alexsandro-filho-digital-creator-2026.jpg',
+      webp: 'img/alexsandro-filho-digital-creator-2026.webp',
+      webpSrcset: 'img/alexsandro-filho-digital-creator-2026-800.webp 800w, img/alexsandro-filho-digital-creator-2026.webp 1200w',
       largura: 1200, altura: 675,
       alt: 'Alexsandro Filho, digital creator de Manaus, de moletom preto em frente a um fundo branco',
     },
