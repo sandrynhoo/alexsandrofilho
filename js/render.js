@@ -94,7 +94,10 @@
     const f = S.ficha || {};
     const itens = (f.itens || []).map((i) => `<div class="ficha-item"><dt>${esc(i.rotulo)}</dt><dd>${esc(i.valor)}</dd></div>`).join('');
     if (!itens && !f.nome) return '';
-    return `${f.nome ? `<p class="ficha-nome">${esc(f.nome)}</p>` : ''}<dl class="ficha-lista">${itens}</dl>`;
+    const bandeira = f.bandeira
+      ? '<svg class="bandeira" viewBox="0 0 28 20" role="img" aria-label="Brasil"><clipPath id="bandeira-borda"><rect width="28" height="20" rx="4"/></clipPath><g clip-path="url(#bandeira-borda)"><rect width="28" height="20" fill="#009c3b"/><path d="M14 2.6 25.4 10 14 17.4 2.6 10z" fill="#ffdf00"/><circle cx="14" cy="10" r="4.6" fill="#002776"/><path d="M9.6 8.9c2.9-.5 6.2 0 8.7 1.6l-.3.9c-2.4-1.5-5.5-2-8.2-1.6z" fill="#fff"/></g></svg>'
+      : '';
+    return `${f.nome ? `<p class="ficha-nome">${esc(f.nome)}${bandeira}</p>` : ''}<dl class="ficha-lista">${itens}</dl>`;
   }
 
   // Foto destacada (16:9) no começo do texto "Sobre"
