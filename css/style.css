@@ -247,7 +247,7 @@ a.rede:hover .rede-seta { color: var(--cor); transform: translate(3px, -3px); }
 }
 .ficha::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(var(--c1), var(--c2)); }
 .ficha-nome { font-family: var(--titulo); font-weight: 700; font-size: 18px; letter-spacing: -.01em; padding-bottom: 14px; border-bottom: 1px solid var(--borda); }
-.ficha-nome { display: flex; align-items: center; gap: 10px; }
+.ficha-nome { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .bandeira { width: 24px; height: auto; flex: none; box-shadow: 0 0 0 1px rgba(255,255,255,.12); border-radius: 4px; }
 .ficha-lista { margin: 0; }
 .ficha-item { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--borda); }

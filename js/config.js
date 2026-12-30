@@ -56,7 +56,7 @@ window.SITE = {
       { rotulo: 'Formação', valor: 'TI e Jornalismo' },
       { rotulo: 'Ensino', valor: 'IFAM e Fametro' },
       { rotulo: 'Nascimento', valor: '16/03/2003' },
-      { rotulo: 'Local', valor: 'Manaus, AM' },
+      { rotulo: 'Local', valor: 'Manaus' },
     ],
   },
 
