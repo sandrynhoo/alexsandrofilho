@@ -12,7 +12,7 @@ Tudo o que aparece no site fica em **`js/config.js`**:
 - **Foto de perfil** (`foto`): o círculo do topo. Usa `img/alexsandro-filho-perfil-2026-*.webp` em 3 tamanhos. Sem foto, aparecem as iniciais.
 - **Perfis:** em cada canal, preencha `instagram`, `tiktok` e `youtube`. Pode ser só o `@perfil` ou o link completo. O que ficar vazio aparece como "em breve".
 - **Canais:** a ordem da lista é a ordem do site. Dá para trocar o nome e a cor de cada um.
-- **Sobre:** em `sobre`, cada item da lista é um parágrafo. Em `destaques` ficam os quadradinhos ao lado do texto.
+- **Biografia:** em `sobre`, cada item da lista é um parágrafo. Em `ficha` fica a ficha técnica ao lado do texto (nome, formação, nascimento e local).
 - **Google e redes sociais** (`seo`): título, descrição, dados da pessoa e a **imagem destacada** 16:9 (1200 × 675), que aparece no Sobre e quando o link é compartilhado.
 
 Depois de editar, rode:

@@ -241,13 +241,17 @@ a.rede:hover .rede-seta { color: var(--cor); transform: translate(3px, -3px); }
   font-size: clamp(30px, 5.4vw, 60px); line-height: 1.05; letter-spacing: -.02em;
   background: linear-gradient(90deg, var(--texto) 40%, var(--c2)); -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.destaques { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 28px; }
-.destaque {
-  padding: 14px 16px; border-radius: 16px; background: var(--card); border: 1px solid var(--borda);
-  display: flex; flex-direction: column; gap: 2px;
+.ficha {
+  margin-top: 28px; padding: 22px 22px 8px; border-radius: 20px;
+  background: var(--card); border: 1px solid var(--borda); position: relative; overflow: hidden;
 }
-.destaque strong { font-family: var(--titulo); font-weight: 700; font-size: 16px; color: var(--c2); letter-spacing: -.01em; }
-.destaque span { font-size: 12.5px; color: var(--suave); }
+.ficha::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(var(--c1), var(--c2)); }
+.ficha-nome { font-family: var(--titulo); font-weight: 700; font-size: 18px; letter-spacing: -.01em; padding-bottom: 14px; border-bottom: 1px solid var(--borda); }
+.ficha-lista { margin: 0; }
+.ficha-item { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--borda); }
+.ficha-item:last-child { border-bottom: 0; }
+.ficha-item dt { font-size: 11.5px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--suave); }
+.ficha-item dd { margin: 0; font-family: var(--titulo); font-weight: 600; font-size: 15px; color: var(--c2); text-align: right; }
 .sobre-texto p { font-size: 18px; line-height: 1.75; color: #c6d1e8; }
 .sobre-texto p + p { margin-top: 20px; }
 .sobre-foto {

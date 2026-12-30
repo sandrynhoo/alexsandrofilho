@@ -48,13 +48,15 @@ window.SITE = {
     'Seu trabalho é orientado pela busca por novas formas de comunicar, produzir informação e desenvolver projetos que conectem diferentes áreas de interesse.',
   ],
 
-  // Destaques que aparecem ao lado do texto "Sobre"
-  destaques: [
-    { valor: 'Manaus', rotulo: 'Amazonas' },
-    { valor: 'Jornalismo', rotulo: 'Fametro, 2024' },
-    { valor: 'Informática', rotulo: 'IFAM, 2020' },
-    { valor: 'Desde 2022', rotulo: 'Criando conteúdo' },
-  ],
+  // Ficha técnica ao lado do texto da "Biografia"
+  ficha: {
+    nome: 'Alexsandro Filho',
+    itens: [
+      { rotulo: 'Formação', valor: 'TI e Jornalismo' },
+      { rotulo: 'Nascimento', valor: '16/03/2003' },
+      { rotulo: 'Local', valor: 'Manaus, AM' },
+    ],
+  },
 
   // Google e redes sociais. Depois de mudar este arquivo, rode:
   //   node scripts/build.mjs
@@ -67,6 +69,7 @@ window.SITE = {
     cargo: 'Digital creator',
     descricaoPessoa: 'Jornalista e criador de conteúdo digital de Manaus (AM), com canais de esportes, IRL e tecnologia.',
     local: 'Manaus, Amazonas, Brasil',
+    nascimento: '2003-03-16',   // ano-mês-dia, para o Google
     formacao: ['Instituto Federal do Amazonas (IFAM)', 'Faculdade Metropolitana de Manaus (Fametro)'],
     assuntos: ['Esportes', 'Futebol', 'Jornalismo', 'Tecnologia', 'Inteligência artificial', 'Lifestyle'],
     // Imagem destacada 16:9 (Google, Discover, WhatsApp, Instagram...)

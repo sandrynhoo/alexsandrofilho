@@ -90,9 +90,11 @@
     }).join('');
   }
 
-  function destaques(S) {
-    return (S.destaques || []).map((d) =>
-      `<div class="destaque"><strong>${esc(d.valor)}</strong><span>${esc(d.rotulo)}</span></div>`).join('');
+  function ficha(S) {
+    const f = S.ficha || {};
+    const itens = (f.itens || []).map((i) => `<div class="ficha-item"><dt>${esc(i.rotulo)}</dt><dd>${esc(i.valor)}</dd></div>`).join('');
+    if (!itens && !f.nome) return '';
+    return `${f.nome ? `<p class="ficha-nome">${esc(f.nome)}</p>` : ''}<dl class="ficha-lista">${itens}</dl>`;
   }
 
   // Foto destacada (16:9) no começo do texto "Sobre"
@@ -127,6 +129,8 @@
       image: imagens,
       jobTitle: seo.cargo,
       description: seo.descricaoPessoa,
+      birthDate: seo.nascimento,
+      birthPlace: seo.local ? { '@type': 'Place', name: seo.local } : undefined,
       homeLocation: seo.local ? { '@type': 'Place', name: seo.local } : undefined,
       alumniOf: (seo.formacao || []).map((n) => ({ '@type': 'EducationalOrganization', name: n })),
       knowsAbout: seo.assuntos,
@@ -143,7 +147,7 @@
     return JSON.stringify({ '@context': 'https://schema.org', '@graph': grafo }, (k, v) => (v === undefined ? undefined : v), 2);
   }
 
-  const R = { esc, iniciais, nome, foto, canais, destaques, sobreTexto, rodape, jsonLd, perfis, hash };
+  const R = { esc, iniciais, nome, foto, canais, ficha, sobreTexto, rodape, jsonLd, perfis, hash };
   if (typeof module !== 'undefined' && module.exports) module.exports = R;
   else raiz.RENDER = R;
 })(typeof window !== 'undefined' ? window : globalThis);

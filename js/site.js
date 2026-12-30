@@ -11,13 +11,13 @@
     $('nome').innerHTML = R.nome(S);
     $('titulo').textContent = S.titulo || '';
     $('listaCanais').innerHTML = R.canais(S);
-    $('destaques').innerHTML = R.destaques(S);
+    $('ficha').innerHTML = R.ficha(S);
     $('sobreTexto').innerHTML = R.sobreTexto(S);
     $('rodape').innerHTML = R.rodape(S);
   }
   if (!(S.sobre || []).length) {
-    $('sobre')?.remove();
-    document.querySelector('.menu a[href="#sobre"]')?.remove();
+    $('biografia')?.remove();
+    document.querySelector('.menu a[href="#biografia"]')?.remove();
   }
   const ano = $('ano');
   if (ano) ano.textContent = new Date().getFullYear();
