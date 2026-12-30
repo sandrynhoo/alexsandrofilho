@@ -42,7 +42,7 @@ window.SITE = {
 
   // Seção "Sobre" no fim da página. Cada item da lista é um parágrafo.
   sobre: [
-    'Natural de Manaus (AM), Alexsandro Malheiros Coutinho Filho nasceu em 2003. É técnico em Informática pelo Instituto Federal do Amazonas (IFAM), formação concluída em 2020, e graduado em Jornalismo pela Faculdade Metropolitana de Manaus (Fametro), em 2024.',
+    'Natural de Manaus, Alexsandro Malheiros Coutinho Filho nasceu em 2003. É técnico em Informática pelo Instituto Federal do Amazonas (IFAM), formação concluída em 2020, e graduado em Jornalismo pela Faculdade Metropolitana de Manaus (Fametro), em 2024.',
     'Sua trajetória na produção de conteúdo digital começou em 2022, com foco no universo esportivo. Desde então, passou a desenvolver projetos voltados ao jornalismo, à comunicação e à criação de conteúdo para plataformas digitais.',
     'Além do esporte, seus interesses abrangem áreas como tecnologia, inteligência artificial e lifestyle, ampliando suas possibilidades de atuação e produção de conteúdo.',
     'Seu trabalho é orientado pela busca por novas formas de comunicar, produzir informação e desenvolver projetos que conectem diferentes áreas de interesse.',
@@ -56,7 +56,7 @@ window.SITE = {
       { rotulo: 'Formação', valor: 'TI e Jornalismo' },
       { rotulo: 'Ensino', valor: 'IFAM | Fametro' },
       { rotulo: 'Nascimento', valor: '16/03/2003' },
-      { rotulo: 'Local', valor: 'Manaus' },
+      { rotulo: 'Local', valor: 'Manaus, AM' },
     ],
   },
 
