@@ -80,6 +80,7 @@ window.SITE = {
       webp: 'img/alexsandro-filho-digital-creator-2026.webp',
       webpSrcset: 'img/alexsandro-filho-digital-creator-2026-800.webp 800w, img/alexsandro-filho-digital-creator-2026.webp 1200w',
       largura: 1200, altura: 675,
+      mostrarNoSite: false,   // true = aparece também no começo da Biografia
       alt: 'Alexsandro Filho, digital creator de Manaus, de moletom preto em frente a um fundo branco',
     },
   },

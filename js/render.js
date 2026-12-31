@@ -100,10 +100,10 @@
     return `${f.nome ? `<p class="ficha-nome">${esc(f.nome)}${bandeira}</p>` : ''}<dl class="ficha-lista">${itens}</dl>`;
   }
 
-  // Foto destacada (16:9) no começo do texto "Sobre"
+  // Foto destacada (16:9) no começo da Biografia, só se imagem.mostrarNoSite for true
   function sobreTexto(S) {
     const im = (S.seo || {}).imagem;
-    const fig = im && im.jpg
+    const fig = im && im.jpg && im.mostrarNoSite
       ? `<figure class="sobre-foto"><picture>${im.webpSrcset ? `<source type="image/webp" srcset="${esc(im.webpSrcset)}" sizes="(max-width: 900px) calc(100vw - 40px), 640px">` : ''}<img src="${esc(im.jpg)}" width="${im.largura}" height="${im.altura}" alt="${esc(im.alt)}" loading="lazy" decoding="async"></picture></figure>`
       : '';
     return fig + (S.sobre || []).map((t) => `<p>${esc(t)}</p>`).join('');
