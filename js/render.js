@@ -100,6 +100,14 @@
     return `${f.nome ? `<p class="ficha-nome">${esc(f.nome)}${bandeira}</p>` : ''}<dl class="ficha-lista">${itens}</dl>`;
   }
 
+  // Posts do X: o link vira o post de verdade quando o script do X carrega
+  function postsX(S) {
+    return (S.postsX || []).map((u) => {
+      const url = String(u).split('?')[0].replace('https://twitter.com/', 'https://x.com/');
+      return `<div class="post-x"><blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-conversation="none" data-lang="pt"><a href="${esc(url)}">Ver post de ${esc(S.nome)} no X</a></blockquote></div>`;
+    }).join('');
+  }
+
   // Foto destacada (16:9) no começo da Biografia, só se imagem.mostrarNoSite for true
   function sobreTexto(S) {
     const im = (S.seo || {}).imagem;
@@ -150,7 +158,7 @@
     return JSON.stringify({ '@context': 'https://schema.org', '@graph': grafo }, (k, v) => (v === undefined ? undefined : v), 2);
   }
 
-  const R = { esc, iniciais, nome, foto, canais, ficha, sobreTexto, rodape, jsonLd, perfis, hash };
+  const R = { esc, iniciais, nome, foto, canais, postsX, ficha, sobreTexto, rodape, jsonLd, perfis, hash };
   if (typeof module !== 'undefined' && module.exports) module.exports = R;
   else raiz.RENDER = R;
 })(typeof window !== 'undefined' ? window : globalThis);

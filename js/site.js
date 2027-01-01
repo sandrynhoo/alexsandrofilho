@@ -11,6 +11,7 @@
     $('nome').innerHTML = R.nome(S);
     $('titulo').textContent = S.titulo || '';
     $('listaCanais').innerHTML = R.canais(S);
+    $('listaX').innerHTML = R.postsX(S);
     $('ficha').innerHTML = R.ficha(S);
     $('sobreTexto').innerHTML = R.sobreTexto(S);
     $('rodape').innerHTML = R.rodape(S);
@@ -19,6 +20,25 @@
     $('biografia')?.remove();
     document.querySelector('.menu a[href="#biografia"]')?.remove();
   }
+  if (!(S.postsX || []).length) $('no-x')?.remove();
+
+  // Script do X: só carrega quando a seção "No X" chega perto da tela
+  const secaoX = $('no-x');
+  if (secaoX) {
+    const carregarX = () => {
+      if (document.getElementById('x-widgets')) return;
+      const sc = document.createElement('script');
+      sc.id = 'x-widgets'; sc.async = true; sc.src = 'https://platform.twitter.com/widgets.js';
+      document.body.appendChild(sc);
+    };
+    if ('IntersectionObserver' in window) {
+      const ioX = new IntersectionObserver((itens) => {
+        if (itens.some((i) => i.isIntersecting)) { ioX.disconnect(); carregarX(); }
+      }, { rootMargin: '400px 0px' });
+      ioX.observe(secaoX);
+    } else carregarX();
+  }
+
   const ano = $('ano');
   if (ano) ano.textContent = new Date().getFullYear();
 

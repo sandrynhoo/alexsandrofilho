@@ -80,6 +80,7 @@ const blocos = {
   nome: R.nome(S),
   titulo: esc(S.titulo),
   canais: R.canais(S),
+  postsX: R.postsX(S),
   ficha: R.ficha(S),
   sobre: R.sobreTexto(S),
   rodape: R.rodape(S),

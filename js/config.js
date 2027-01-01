@@ -41,6 +41,11 @@ window.SITE = {
   ],
 
   // Seção "Sobre" no fim da página. Cada item da lista é um parágrafo.
+  // Posts do X mostrados na seção "No X" (cole o link do post). Lista vazia = seção some.
+  postsX: [
+    'https://x.com/alexsandrofilh/status/2139050439433671047',
+  ],
+
   sobre: [
     'Natural de Manaus, Alexsandro Malheiros Coutinho Filho nasceu em 2003. É técnico em Informática pelo Instituto Federal do Amazonas (IFAM), formação concluída em 2020, e graduado em Jornalismo pela Faculdade Metropolitana de Manaus (Fametro), em 2024.',
     'Sua trajetória na produção de conteúdo digital começou em 2022, com foco no universo esportivo. Desde então, passou a desenvolver projetos voltados ao jornalismo, à comunicação e à criação de conteúdo para plataformas digitais.',
