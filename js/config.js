@@ -12,7 +12,7 @@
 window.SITE = {
   nome: 'Alexsandro Filho',
   titulo: 'digital creator',
-  rodape: 'ASTROTURFING',   // texto depois do nome no rodapé (vazio = não aparece)
+  rodape: 'Powered by ASTROTURFING',   // texto depois do nome no rodapé (vazio = não aparece)
   // Foto de perfil (círculo do topo), em WebP com 3 tamanhos
   foto: {
     src: 'img/alexsandro-filho-perfil-2026-480.webp',

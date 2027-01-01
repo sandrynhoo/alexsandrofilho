@@ -110,7 +110,7 @@
   }
 
   function rodape(S) {
-    const extra = S.rodape ? ` <span class="rodape-ponto" aria-hidden="true">•</span> ${esc(S.rodape)}` : '';
+    const extra = S.rodape ? ` <span class="rodape-ponto" aria-hidden="true">•</span> <span class="rodape-extra">${esc(S.rodape)}</span>` : '';
     return `© <span id="ano">${new Date().getFullYear()}</span> ${esc(S.nome)}${extra}`;
   }
 
