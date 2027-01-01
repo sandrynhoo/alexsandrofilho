@@ -75,12 +75,16 @@ window.SITE = {
   //   node scripts/build.mjs
   seo: {
     url: 'https://alexsandrofilho.com/',
-    titulo: 'Alexsandro Filho | Digital creator',
-    descricao: 'Alexsandro Filho, digital creator e jornalista de Manaus (AM). Conteúdo de esportes, IRL e tecnologia: todos os meus canais no Instagram, TikTok e YouTube.',
+    titulo: 'Alexsandro Filho | Jornalista e digital creator de Manaus',
+    descricao: 'Alexsandro Filho é jornalista e digital creator de Manaus (AM). Conteúdo de esportes, IRL e tecnologia: todos os canais no Instagram, TikTok, YouTube e X.',
     descricaoCurta: 'Esportes, IRL e Tech: todos os meus canais em um só lugar.',
     nomeCompleto: 'Alexsandro Malheiros Coutinho Filho',
-    cargo: 'Digital creator',
+    cargo: ['Jornalista', 'Digital creator'],
     descricaoPessoa: 'Jornalista e criador de conteúdo digital de Manaus (AM), com canais de esportes, IRL e tecnologia.',
+    // Ajuda o Google a não confundir você com pessoas de nome parecido
+    diferenciar: 'Jornalista e criador de conteúdo brasileiro, nascido em Manaus (AM) em 2003. Não é o jogador de futebol homônimo.',
+    // Outros perfis seus que não estão nos botões (entram só para o Google)
+    outrosPerfis: ['https://x.com/alexsandrofilh'],
     local: 'Manaus, Amazonas, Brasil',
     nascimento: '2003-03-16',   // ano-mês-dia, para o Google
     formacao: ['Instituto Federal do Amazonas (IFAM)', 'Faculdade Metropolitana de Manaus (Fametro)'],

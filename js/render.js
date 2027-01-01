@@ -147,12 +147,15 @@
       image: imagens,
       jobTitle: seo.cargo,
       description: seo.descricaoPessoa,
+      disambiguatingDescription: seo.diferenciar,
+      nationality: { '@type': 'Country', name: 'Brasil' },
+      knowsLanguage: 'pt-BR',
       birthDate: seo.nascimento,
       birthPlace: seo.local ? { '@type': 'Place', name: seo.local } : undefined,
       homeLocation: seo.local ? { '@type': 'Place', name: seo.local } : undefined,
       alumniOf: (seo.formacao || []).map((n) => ({ '@type': 'EducationalOrganization', name: n })),
       knowsAbout: seo.assuntos,
-      sameAs: perfis(S),
+      sameAs: [...new Set([...perfis(S), ...(seo.outrosPerfis || [])])],
     };
     const grafo = [
       { '@type': 'WebSite', '@id': url + '#site', url, name: S.nome, inLanguage: 'pt-BR', publisher: { '@id': url + '#pessoa' } },
