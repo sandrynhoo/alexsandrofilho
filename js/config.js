@@ -41,9 +41,15 @@ window.SITE = {
   ],
 
   // Seção "Sobre" no fim da página. Cada item da lista é um parágrafo.
-  // Posts do X mostrados na seção "No X" (cole o link do post). Lista vazia = seção some.
+  // Posts do X mostrados na seção "No X". Lista vazia = seção some.
+  // "url" é obrigatório; "texto" e "data" aparecem enquanto o X carrega
+  // (ou se ele falhar). Também dá para colocar só o link, entre aspas.
   postsX: [
-    'https://x.com/alexsandrofilh/status/2139050439433671047',
+    {
+      url: 'https://x.com/alexsandrofilh/status/2139050439433671047',
+      texto: 'galera do https://t.co/gkJeJr6XqL\n\nsegue aí ✌🏻',
+      data: 'January 1, 2027',
+    },
   ],
 
   sobre: [

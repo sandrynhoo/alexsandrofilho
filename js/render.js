@@ -102,9 +102,16 @@
 
   // Posts do X: o link vira o post de verdade quando o script do X carrega
   function postsX(S) {
-    return (S.postsX || []).map((u) => {
-      const url = String(u).split('?')[0].replace('https://twitter.com/', 'https://x.com/');
-      return `<div class="post-x"><blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-conversation="none" data-lang="pt"><a href="${esc(url)}">Ver post de ${esc(S.nome)} no X</a></blockquote></div>`;
+    return (S.postsX || []).map((p) => {
+      const post = typeof p === 'string' ? { url: p } : (p || {});
+      const url = String(post.url || '').split('?')[0].replace('https://twitter.com/', 'https://x.com/');
+      if (!url) return '';
+      const perfil = (url.match(/x\.com\/([\w]+)\/status/) || [])[1];
+      // Texto do post com links clicáveis e quebras de linha
+      const texto = post.texto
+        ? `<p lang="pt" dir="ltr">${esc(post.texto).replace(/https?:\/\/[^\s<]+/g, (l) => `<a href="${l}">${l}</a>`).replace(/\n/g, '<br>')}</p>&mdash; ${esc(S.nome)}${perfil ? ` (@${esc(perfil)})` : ''} <a href="${esc(url)}">${esc(post.data || 'Ver no X')}</a>`
+        : `<a href="${esc(url)}">Ver post de ${esc(S.nome)} no X</a>`;
+      return `<div class="post-x"><blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-conversation="none" data-lang="pt">${texto}</blockquote></div>`;
     }).join('');
   }
 

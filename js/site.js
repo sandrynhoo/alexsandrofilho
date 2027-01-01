@@ -28,7 +28,7 @@
     const carregarX = () => {
       if (document.getElementById('x-widgets')) return;
       const sc = document.createElement('script');
-      sc.id = 'x-widgets'; sc.async = true; sc.src = 'https://platform.twitter.com/widgets.js';
+      sc.id = 'x-widgets'; sc.async = true; sc.src = 'https://platform.x.com/widgets.js'; sc.charset = 'utf-8';
       document.body.appendChild(sc);
     };
     if ('IntersectionObserver' in window) {

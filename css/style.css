@@ -178,6 +178,8 @@ main { overflow: hidden; }
 .post-x blockquote.twitter-tweet:not(.twitter-tweet-rendered) {
   padding: 22px; border-radius: 20px; background: var(--card); border: 1px solid var(--borda); text-align: center;
 }
+.post-x blockquote.twitter-tweet:not(.twitter-tweet-rendered) { text-align: left; color: var(--suave); font-size: 14px; }
+.post-x blockquote.twitter-tweet p { color: var(--texto); font-size: 17px; line-height: 1.5; margin-bottom: 12px; }
 .post-x blockquote.twitter-tweet a { color: var(--c2); font-weight: 600; text-decoration: none; }
 
 .canais { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
