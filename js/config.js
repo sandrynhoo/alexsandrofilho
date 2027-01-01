@@ -36,7 +36,7 @@ window.SITE = {
     {
       nome: 'Tech',
       cor: '#6fb1ff',
-      instagram: '@alexwemby', tiktok: '', youtube: '@oalexsandrofilho',
+      instagram: '@alexwemby', tiktok: '@alexsandrofilho.ia', youtube: '@oalexsandrofilho',
     },
   ],
 
