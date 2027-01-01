@@ -75,7 +75,7 @@ window.SITE = {
   //   node scripts/build.mjs
   seo: {
     url: 'https://alexsandrofilho.com/',
-    titulo: 'Alexsandro Filho | Jornalista e digital creator de Manaus',
+    titulo: 'Alexsandro Filho',
     descricao: 'Alexsandro Filho é jornalista e digital creator de Manaus (AM). Conteúdo de esportes, IRL e tecnologia: todos os canais no Instagram, TikTok, YouTube e X.',
     descricaoCurta: 'Esportes, IRL e Tech: todos os meus canais em um só lugar.',
     nomeCompleto: 'Alexsandro Malheiros Coutinho Filho',
